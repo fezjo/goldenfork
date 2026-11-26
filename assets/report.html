@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="goldenfork">
+<title>__TITLE__</title>
+<style>
+__CSS__
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">goldenfork<span>fork intelligence</span></div>
+    <div id="repo"></div>
+    <div class="grow"></div>
+    <div id="fetched" class="faint small"></div>
+  </header>
+
+  <section id="crawlbox" class="crawlbox idle hidden">
+    <form id="crawlform" autocomplete="off">
+      <input id="crawlq" type="text" spellcheck="false"
+             placeholder="owner/repo, owner repo, or https://github.com/owner/repo">
+      <button class="btn primary" id="crawlbtn" type="submit">Find forks</button>
+    </form>
+    <div id="progress" class="progress hidden">
+      <div class="track"><div class="fill" id="fill"></div></div>
+      <div class="ptext" id="ptext"></div>
+    </div>
+    <div id="crawlerr" class="error hidden"></div>
+  </section>
+
+  <div id="banner" class="banner hidden"></div>
+
+  <section id="summary" class="summary"></section>
+
+  <div class="controls">
+    <input id="filter" class="search" type="search" placeholder="Filter forks, owners, descriptions…" autocomplete="off">
+    <select id="preset" title="Sort preset">
+      <option value="interesting">Auto: most interesting</option>
+      <option value="ahead">Most commits ahead</option>
+      <option value="stars">Most stars</option>
+      <option value="recent">Recently pushed</option>
+      <option value="diverged">Most diverged</option>
+      <option value="forked">Most forked</option>
+      <option value="newest">Newest fork</option>
+    </select>
+    <label class="toggle" title="Hide forks that added nothing at all">
+      <input type="checkbox" id="copies"> show sync copies
+    </label>
+    <label class="toggle" title="Hide archived forks">
+      <input type="checkbox" id="archived" checked> hide archived
+    </label>
+    <div class="spacer"></div>
+    <details class="colmenu">
+      <summary>Columns ▾</summary>
+      <div class="pop" id="colpop"></div>
+    </details>
+    <button class="btn" id="csv" title="Download the filtered table as CSV">CSV</button>
+  </div>
+
+  <div id="notice" class="faint small"></div>
+  <div class="tablewrap">
+    <table id="tbl">
+      <thead></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <footer id="foot" class="foot"></footer>
+</div>
+
+<script id="boot" type="application/json">__BOOT__</script>
+<script>
+__JS__
+</script>
+</body>
+</html>

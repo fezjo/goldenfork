@@ -1,0 +1,16 @@
+# build output
+/target
+
+# legacy local cache (old default)
+/.cache
+
+# generated reports and exports
+/report.html
+goldenfork-*.json
+*.csv
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
